@@ -1,46 +1,74 @@
-# 👩‍💻 Manisha Dharmik  
+# Hi, I'm Manisha 👋
 
-**Flutter Developer | Aspiring AI Engineer**  
+**GenAI Engineer · AI Agents · LangGraph · RAG · Python · FastAPI**
 
-I’m a developer from India 🇮🇳, currently building cross-platform mobile apps with **Flutter**.  
-My long-term vision is to transition into **AI/ML, Deep Learning, and Generative AI** to become a skilled **AI Engineer**.  
+Full-stack engineer and technical team lead with **4+ years** of experience. I'm the sole engineer behind a US client's 4 production apps, backends and web platforms, including an **LLM-assisted data pipeline running in production**.
 
----
+I now specialize in **Generative AI and agentic systems**: tool-calling agents, LangGraph workflows with human-in-the-loop approval and persistent memory, and RAG pipelines with grounded, cited answers.
 
-## 🛠️ Skills & Technologies  
-
-- **Mobile Development:** Flutter (Dart), Riverpod, Firebase, Appwrite, Android, iOS  
-- **Programming Languages:** Python, Dart, Java  
-- **Data & AI (Learning):** Machine Learning, Deep Learning, Generative AI  
-- **Tools & Workflow:** Git/GitHub, REST APIs, UI/UX best practices, Python Libraries, DevOps Tools  
+📍 Nagpur, India · Open to remote & relocation
 
 ---
 
-## 📚 Current Focus  
+## 🚀 Featured Projects
 
-- 🤖 Advancing in **Machine Learning & Deep Learning** with Python  
-- 🧠 Exploring **Generative AI** and its integration with mobile apps  
+### 🤖 [AI Operations Agent](https://github.com/manishadharmik7/ai-operations-agent): IT/HR helpdesk agent
+`LangGraph` `Tool Calling` `Human-in-the-Loop` `RAG` `ChromaDB` `Pydantic` `SQLAlchemy` `FastAPI`
+- Built first as a **from-scratch ReAct loop** (no framework), then rebuilt as a **LangGraph StateGraph** with conditional routing
+- Reads leave balances and tickets from SQL. Creates tickets only after **human approval** (interrupt/resume), with duplicate detection
+- **Persistent memory** with a SQLite checkpointer and thread IDs. **Agentic RAG** over company runbooks with mandatory citations
+- Hallucinations reduced with **code guards**, not only prompts: validated tool arguments, similarity thresholds, re-prompt node
+- *In progress:* FastAPI streaming service, multi-agent supervisor, MCP server, evaluation & tracing, cloud deployment
+
+### 📄 [Enterprise RAG API](https://github.com/manishadharmik7/enterprise-agentic-rag): question answering over company documents
+`FastAPI` `LangChain` `ChromaDB` `BM25` `Groq` `Pytest`
+- **Hybrid retrieval:** vector search + BM25 keyword search, merged with Reciprocal Rank Fusion
+- PDF upload with validation, page-level citations, conversation memory and streaming responses
+- Offline pytest suite covering retrieval, citations, upload security and error handling
+
+### 🧠 [Personal Knowledge Base RAG](https://github.com/manishadharmik7/personal-kb-rag)
+`LangChain` `ChromaDB` `Hugging Face` `Streamlit`
+- RAG that classifies documents at ingestion time and routes queries by intent, running fully local with open-source models
+
+### 📝 [Resume Screening & Matching](https://github.com/manishadharmik7/resume-screening-nlp)
+`Sentence-BERT` `NLP` `Streamlit`
+- Matches résumés to job descriptions with semantic similarity, and lists matched and missing skills
 
 ---
 
-## 📊 GitHub Insights  
+## 🛠️ Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manishadharmik7&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manishadharmik7&layout=compact&theme=tokyonight)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=manishadharmik7&theme=tokyonight&hide_border=false)  
-
----
-
-## 🌐 Connect with Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishadharmik)  
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?logo=github&logoColor=white)](https://github.com/manishadharmik7)  
-[![Linktree](https://img.shields.io/badge/Linktree-39E09B?logo=linktree&logoColor=white)](https://linktr.ee/codecraftmanisha)  
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@codecraftmanisha_official?si=JQt6TOeebwz0ePKN)  
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://www.instagram.com/codecraftmanisha_official/profilecard/?igsh=NWU4cTg3ZHNwYmtn)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://manishadharmik7.github.io/manishadharmik7.manisha_portfolio/)  
-[![Resume](https://img.shields.io/badge/Resume-%23FFDD00.svg?logo=googledocs&logoColor=black)](https://drive.google.com/file/d/1Z0xLskvtsrIUm7BTuCG6EZR2fO3-1ps7/view)  
+| Area | Tools |
+|---|---|
+| **Agentic AI** | LangGraph, Tool Calling, ReAct, Human-in-the-Loop, Agent Memory, Structured Output |
+| **GenAI & LLMs** | LangChain, RAG, Prompt Engineering, Groq, OpenAI SDK, Claude, Hugging Face |
+| **Retrieval** | ChromaDB, Embeddings, Sentence-Transformers, Hybrid Search (BM25 + vector), Chunking |
+| **Backend** | Python, FastAPI, Flask, Pydantic, SQLAlchemy, SQLite, REST APIs |
+| **ML & NLP** | Scikit-learn, Pandas, NumPy, Sentence-BERT, XGBoost |
+| **Cloud & DevOps** | Docker, AWS (basics), GitHub Actions, Netlify, Cloudflare, Linode |
+| **Mobile & Web** | Flutter, Dart, Riverpod, Firebase, Appwrite, Stripe |
 
 ---
 
-⭐ *Focused on Flutter today, building for AI tomorrow.*  
+## 💼 Experience
+
+**Technical Team Lead (Full-Stack, Mobile & AI) · Swazei** · *Nov 2023 – present · Remote (US client)*
+- Built an **LLM-assisted data pipeline** in production: Instagram Graph API sync → event extraction → LLM verification with strict structured output → human review before publishing
+- Shipped 4 Flutter apps to the App Store and Google Play. Built a serverless backend with 15 functions. Run 6+ live sites
+
+**Flutter Developer · MedCab** · *Jun 2022 – Oct 2023*
+- Apps used by 50,000+ consumers and 500+ drivers (50K+ downloads)
+
+---
+
+## 📚 Currently Learning
+Multi-agent systems · MCP · LLM evaluation (RAGAS) & tracing · Cloud LLM platforms (Azure OpenAI / AWS Bedrock)
+
+---
+
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishadharmik)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=githubpages&logoColor=white)](https://manishadharmik7.github.io/manishadharmik7.manisha_portfolio/)
+
+📄 Résumé available on request via LinkedIn.
